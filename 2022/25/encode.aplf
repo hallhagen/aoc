@@ -1,0 +1,6 @@
+ encode←{
+     encodingLength ← 2×⌊5⍟⍵
+     encoded ← (encodingLength⍴5)⊤⍵
+     nums ← {⍵/⍨∨\⍵≠0} {⍵ + (1∘⌽+¯5∘×) 2<⍵} ⍣≡ encoded
+     ⎕UCS 2 1 0 ¯1 ¯2 {⍺⍺(⍵⍵⌷⍨∘⊂⍳)@(∊∘⍺⍺)⍵} 50 49 48 45 61  ⊢ nums
+ }
