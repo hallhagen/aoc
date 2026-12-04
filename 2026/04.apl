@@ -6,8 +6,8 @@ fits←{2>≢∪⍵~'?'}
 ⍝     If it's less than two the column matches
 
 lenmatch←{∧/fits¨↓⍉(⍺,⍨⌈n÷⍺)⍴⍵,'?'⍴⍨⍺|⍨n←⍴⍵}
-⍝                              Pad ⍵ with '?' to divisible length
-⍝                  Reshape ⍵ into a matrix with ⍺ rows
+⍝                               Pad ⍵ with '?' to divisible length
+⍝                   Reshape ⍵ into a matrix with ⍺ rows
 ⍝           Check each column to see if it's printable
 ⍝         Return true if all columns are printable
 
